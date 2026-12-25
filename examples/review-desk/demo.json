@@ -1,0 +1,10 @@
+{
+  "schema_version": 2,
+  "id": "review-desk",
+  "version": "0.5.4",
+  "launch_sha256": "cfb68bee7238684ab6cde8668411f2e18ec94af8120b072bdbbeb3254122a62e",
+  "application": {
+    "source": "./application.wasm",
+    "sha256": "publication"
+  }
+}
